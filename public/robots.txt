@@ -1,2 +1,4 @@
 User-agent: *
-Disallow: /
+Allow: /
+Sitemap: https://macampagne2027.fr/sitemap.xml
+
